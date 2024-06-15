@@ -38,3 +38,9 @@ simply install a generic package with
 sudo apt install linux-headers-5.15.0-100-generic
 ```
 
+Then compile the equivalence check program with
+```console
+cd bpf-equivalence-check/src
+make
+```
+
