@@ -44,3 +44,10 @@ cd bpf-equivalence-check/src
 make
 ```
 
+## 3. Set-up Python Environment and Run the wrapper script
+```console
+sudo apt install python3 python3-pip
+sudo pip3 install jycm tqdm docker
+```
+
+
