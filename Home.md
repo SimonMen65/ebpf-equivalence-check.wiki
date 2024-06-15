@@ -12,3 +12,29 @@ sudo docker pull sebymiano/pix-klee:latest
 ```
 
 ## 2. Compile the `equivalence-check` script.
+First clone the repo to a local dir
+
+```console
+git clone https://github.com/SimonMen65/ebpf-equivalence-check.git --recurse-submodules
+cd ebpf-equivalence-check/bpf-equivalence-check
+sudo ./install-deps.sh
+```
+if error occurred when running `sudo apt install linux-headers-xx` if using Linux on Windows (WSL) or Virtual Machine with Cloud Providers (AWS, Azure and others). 
+Please run 
+
+```console
+uname -r
+```
+to get your kernel version (and release)
+
+An example version release from WSL could be:
+```
+5.15.x-WSL2-Microsoft
+```
+
+simply install a generic package with 
+
+```console
+sudo apt install linux-headers-5.15.0-100-generic
+```
+
