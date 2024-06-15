@@ -9,6 +9,7 @@ You can get the Docker with the following command:
 
 ```console
 sudo docker pull sebymiano/pix-klee:latest
+sudo docker run -it sebymiano/pix-klee:latest
 ```
 
 ## 2. Compile the `equivalence-check` script.
@@ -49,5 +50,30 @@ make
 sudo apt install python3 python3-pip
 sudo pip3 install jycm tqdm docker
 ```
+
+```console
+cd scripts
+sudo python3 equivalence-checker.py -h
+```
+
+If it prints out as following:
+```
+usage: equivalence-checker.py [-h] [--docker-image DOCKER_IMAGE] [-b EQUIVALENCE_BIN] [-o OUTPUT_DIR] PROG_A_FOLDER PROG_B_FOLDER
+...
+...
+```
+
+Congratulations! You have the environment settled successfully!
+
+You can now specify the folder of the first and second BPF program you want to check the equivalence for. 
+**Note**: The folder should have a structure similar to the one of the other programs, otherwise the tool will not work.
+
+For instance, you can check the equivalence of the `fw` program using the following command and save the results on the `test` folder:
+```console
+sudo python3 equivalence-checker.py ../ebpf-nfs/fw/ ../ebpf-nfs/fw/ -b ../bpf-equivalence-check/src/equivalence_check -o test
+```
+
+This will run the `docker` container, and the `equivalence_check` to get the difference between the generated test cases.
+
 
 
