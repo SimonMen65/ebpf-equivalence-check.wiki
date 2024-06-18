@@ -9,7 +9,6 @@ You can get the Docker with the following command:
 
 ```console
 sudo docker pull sebymiano/pix-klee:latest
-sudo docker run -it sebymiano/pix-klee:latest
 ```
 
 ## 2. Compile the `equivalence-check` script.
