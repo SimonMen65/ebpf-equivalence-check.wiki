@@ -11,7 +11,7 @@ You can get the Docker with the following command:
 sudo docker pull sebymiano/pix-klee:latest
 ```
 
-## 2. Compile the `equivalence-check` script.
+## 2. Compile the `equivalence-check` script Locally.
 First clone the repo to a local dir
 
 ```console
